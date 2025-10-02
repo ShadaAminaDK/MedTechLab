@@ -1,0 +1,3 @@
+learn git and git hub
+learn to use my dev setup
+learn branches and pull request
